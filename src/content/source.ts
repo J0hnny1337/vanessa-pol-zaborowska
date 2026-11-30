@@ -263,7 +263,7 @@ export const pageHeaders: Record<string, PageHeader> = {
   portfolio: { title: t("Portfolio", "Portfolio"),
     lead: t("Obrazy z siedmiu serii: od marynistyki i pejzażu po portret, martwą naturę i abstrakcje. Kliknij obraz, żeby go powiększyć.", "Paintings from seven series. Click a painting to enlarge it.") },
   "o-autorce": { title: t("O Autorce", "About the artist"),
-    lead: t("Pedagog i rzeczoznawca malarstwa. Od ponad 30 lat maluje morze i żaglowce, miasta, portrety i kwiaty.", "Art teacher and certified painting appraiser. For over 30 years she has painted the sea and tall ships, cities, portraits and flowers.") },
+    lead: t("Pedagog ·\u00a0Rzeczoznawca\u00a0malarstwa ·\u00a0Autorka", "Art teacher ·\u00a0Certified painting appraiser ·\u00a0Author") }, // twarde spacje: kropka idzie z następnym słowem
   aktualnosci: { title: t("Aktualności", "News"),
     lead: t("W pracowni powstaje album „Architektura Trójmiasta” w technice akwareli. Vanessa tworzy też ilustracje do „Podstaw historii sztuki”, a w malarstwie rozwija nowy nurt: abstrakcyjny impresjonizm.",
       "An album, \"Architecture of the Tricity\", is taking shape in the studio in watercolour. Vanessa is also illustrating \"Foundations of Art History\", and in her painting she is developing a new direction: abstract impressionism.") },
