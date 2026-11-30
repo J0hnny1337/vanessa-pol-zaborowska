@@ -13,7 +13,7 @@ export default async function ArtistTalksPage() {
   const [header, page, site, newPhotos] = await Promise.all([
     getPageHeader("spotkania-autorskie"), getContentPage("spotkania-autorskie"), getSite(),
     // nowsze zdjęcia: na początku galerii, we własnych proporcjach
-    getPhotos(["spotkanie-syc-2", "spotkanie-syc-3", "spotkanie-syc-4", "spotkanie-syc-5", "wystawa-roza", "turniej-ug", "wystawa-sand-valley"]),
+    getPhotos(["spotkanie-syc-3", "spotkanie-syc-4", "spotkanie-syc-5", "wystawa-roza", "turniej-ug", "wystawa-sand-valley"]),
   ]);
   if (!header || !page) notFound();
   const photo = page.photo;

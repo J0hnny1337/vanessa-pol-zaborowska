@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getPageHeader, getPaintings, getSite } from "@/content/data";
+import { getPageHeader, getPaintings, getPhotos, getSite } from "@/content/data";
 import PageIntro from "@/components/PageIntro";
 import YearList from "@/components/YearList";
 import ContactBand from "@/components/ContactBand";
@@ -16,7 +16,8 @@ const RECENT_FROM = 2017;
 export default async function AboutPage() {
   const header = await getPageHeader("o-autorce");
   if (!header) notFound();
-  const [site, paintings] = await Promise.all([getSite(), getPaintings()]);
+  const [site, paintings, [aboutPhoto]] = await Promise.all([getSite(), getPaintings(), getPhotos(["autorka-syc"])]);
+  const portrait = aboutPhoto ?? site.portrait; // zdjęcie na górze strony (site.portrait zostaje zapasowym w pasku kontaktu)
   const [education, painting, inspiration, exhibitionsBio] = site.bio;
   const chopin = paintings.find((p) => p.id === "chopin");
   const sails = paintings.find((p) => p.id === "zagle");
@@ -31,9 +32,9 @@ export default async function AboutPage() {
       <PageIntro
         title="Vanessa Pol‑Zaborowska"
         lead={header.lead.pl}
-        media={site.portrait && (
+        media={portrait && (
           <figure className="intro-figure intro-portrait">
-            <Art image={site.portrait.image} placeholder={site.portrait.placeholder} ratio={site.portrait.ratio} priority sizes="(min-width: 900px) 40vw, 100vw" />
+            <Art image={portrait.image} placeholder={portrait.placeholder} ratio={portrait.ratio} priority sizes="(min-width: 900px) 40vw, 100vw" />
           </figure>
         )}
       >
