@@ -217,8 +217,8 @@ export const home: HomePage = {
     "Over the years she has kept her great creative freedom and the curiosity with which she tells stories while teaching. She sparks that curiosity at author meetings, too."),
   stagePaintingIds: ["zagle", "italia", "chopin", "lilie-wodne"],
   letter: [
-    t("Mówią o mnie: kolorystka o cienkiej kresce. W obrazach łączę impresję z realizmem.",
-      "People call me a colourist with a fine line. In my paintings I bring together impression and realism."),
+    t("Malarstwo realistyczne daje mi możliwość powrotu do patrzenia w głąb siebie. Nie fotografia, której jest pełno wszędzie, a malarstwo: pewne ruchy pędzla na przemian z lekkością. Faktura tworzy kontrasty i tajemnicę, która ciekawi i daje do myślenia. Zatem to uruchamia wyobraźnię.",
+      "Realist painting lets me return to looking deep within myself. Not photography, which is everywhere, but painting: confident brushstrokes alternating with lightness. Texture creates contrasts and a mystery that intrigues and makes you think. And that is what sets the imagination going."),
     t("Inspirują mnie podróże, ludzie, architektura i muzyka. Zanim obraz powstanie, zbieram wrażenia i układam z nich projekt, który dopiero potem przenoszę na płótno.",
       "I am inspired by travel, people, architecture and music. Before a painting exists, I gather impressions and shape them into an idea, which only later goes onto the canvas."),
     t("Sztuka jest dla mnie istotna wtedy, kiedy zmienia w nas myślenie, zarówno twórcy, jak i odbiorcy.",
