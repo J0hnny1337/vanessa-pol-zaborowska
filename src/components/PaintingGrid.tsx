@@ -11,8 +11,9 @@ export type GridItem = { id: string; image?: Img; placeholder: string; ratio: st
  * Siatka obrazów: kliknięcie otwiera obraz w powiększeniu (strzałki zmieniają obraz, Esc zamyka).
  * Pokazuje pierwsze `visible` pozycji, resztę rozwija przycisk.
  * `ask` dodaje w powiększeniu link „Zapytaj o ten obraz” do formularza na stronie Kontakt.
+ * `masonry` układa zdjęcia w kolumnach bez pustych pól (dla zdjęć o różnych proporcjach).
  */
-export default function PaintingGrid({ items, visible = items.length, label, ask = false }: { items: GridItem[]; visible?: number; label: string; ask?: boolean }) {
+export default function PaintingGrid({ items, visible = items.length, label, ask = false, masonry = false }: { items: GridItem[]; visible?: number; label: string; ask?: boolean; masonry?: boolean }) {
   const [open, setOpen] = useState(false);
   const [current, setCurrent] = useState<number | null>(null);
   const dialog = useRef<HTMLDialogElement>(null);
@@ -30,7 +31,7 @@ export default function PaintingGrid({ items, visible = items.length, label, ask
 
   return (
     <>
-      <ul className="pgrid" data-reveal>
+      <ul className={masonry ? "pgrid pgrid-masonry" : "pgrid"} data-reveal>
         {shown.map((p, i) => (
           <li key={p.id}>
             <button type="button" className="pgrid-open" onClick={() => setCurrent(i)} aria-label={`Powiększ: ${p.title || label}`}>

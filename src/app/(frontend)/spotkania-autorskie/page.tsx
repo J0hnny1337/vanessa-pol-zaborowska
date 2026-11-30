@@ -12,13 +12,14 @@ export const metadata: Metadata = { title: "Spotkania autorskie" };
 export default async function ArtistTalksPage() {
   const [header, page, site, newPhotos] = await Promise.all([
     getPageHeader("spotkania-autorskie"), getContentPage("spotkania-autorskie"), getSite(),
-    getPhotos(["turniej-ug", "wystawa-sand-valley"]), // nowsze zdjęcia: na początku galerii, we własnych proporcjach
+    // nowsze zdjęcia: na początku galerii, we własnych proporcjach
+    getPhotos(["spotkanie-syc-2", "spotkanie-syc-3", "spotkanie-syc-4", "spotkanie-syc-5", "wystawa-roza", "turniej-ug", "wystawa-sand-valley"]),
   ]);
   if (!header || !page) notFound();
   const photo = page.photo;
   const more = [
     ...newPhotos,
-    ...site.exhibitionPhotos.filter((p) => p.id !== photo?.id).slice(2, 9).map((p) => ({ ...p, ratio: "4 / 3" })),
+    ...site.exhibitionPhotos.filter((p) => p.id !== photo?.id).slice(2, 9),
   ];
 
   return (
@@ -52,7 +53,7 @@ export default async function ArtistTalksPage() {
         <section className="photo-sec" aria-labelledby="talk-photos-h">
           <div className="wide">
             <h2 id="talk-photos-h" className="h2" data-reveal>Ze spotkań i wystaw</h2>
-            <PaintingGrid label="Ze spotkań i wystaw" items={more.map((p) => ({ id: p.id, image: p.image, placeholder: p.placeholder, ratio: p.ratio }))} />
+            <PaintingGrid masonry label="Ze spotkań i wystaw" items={more.map((p) => ({ id: p.id, image: p.image, placeholder: p.placeholder, ratio: p.ratio }))} />
           </div>
         </section>
       )}

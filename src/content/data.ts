@@ -21,6 +21,11 @@ const altOf = (id: string) =>
     : id === "turniej-ug" ? "Akwarele Vanessy Pol-Zaborowskiej jako nagrody w turnieju UG Golf Club"
     : id === "wystawa-sand-valley" ? "Obrazy Vanessy Pol-Zaborowskiej wystawione w klubie Sand Valley"
     : id === "spotkanie-syc" ? "Vanessa Pol-Zaborowska podpisuje tomik na spotkaniu autorskim w Super Yachts Club w Gdyni"
+    : id === "spotkanie-syc-2" ? "Vanessa Pol-Zaborowska przy stoliku z tomikami na spotkaniu autorskim w Super Yachts Club w Gdyni"
+    : id === "spotkanie-syc-3" ? "Vanessa Pol-Zaborowska gra na fortepianie podczas spotkania autorskiego w Super Yachts Club w Gdyni"
+    : id === "spotkanie-syc-4" ? "Goście spotkania literacko-malarskiego w Super Yachts Club w Gdyni"
+    : id === "wystawa-roza" ? "Vanessa Pol-Zaborowska z różą rozmawia z gośćmi na wystawie swoich prac"
+    : id === "spotkanie-syc-5" ? "Czytanie prozy poetyckiej na spotkaniu autorskim w Super Yachts Club w Gdyni, w tle obrazy artystki"
     : src.site.artistName;
 
 const photoById = new Map<string, Photo>(

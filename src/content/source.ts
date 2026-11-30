@@ -161,11 +161,17 @@ export const paintings: Painting[] = [
     ["postac-wa19", "", "IMG-20250713-WA0019.jpg", 1200, 1600],
     ["postac-wa25", "", "IMG-20250713-WA0025.jpg", 1200, 1600],
     ["portret-w-galerii", "", "portret-w-galerii.jpg", 900, 1600],
-  ]),
+  ]).concat(
+    inSeries("portret", "Portrety i postacie", [["studium-stopy", "Studium stopy", "studium-stopy.jpg", 572, 756]], 9)
+      .map((p) => ({ ...p, order: 5.5, year: 2026, technique: t("Akwarela", "Watercolour") })), // zaraz po „Akcie”
+  ),
   ...inSeries("martwa-natura", "Kwiaty", [
     ["lilie-wodne", "Lilie wodne", "lilieWodneMaj.jpg", 8903, 8111],
     ["kwiaty-fb", "", "FB_IMG_1744314435555.jpg", 720, 960],
-  ]),
+  ]).concat(
+    inSeries("martwa-natura", "Kwiaty", [["sloneczniki", "Słoneczniki", "sloneczniki.jpg", 486, 361]], 2)
+      .map((p) => ({ ...p, order: 1.5, technique: t("Akwarela", "Watercolour") })), // zaraz po „Liliach wodnych”
+  ),
   ...inSeries("zwierzeta", "Konie i zwierzęta", [
     ["konie-1", "", "20260616_142640.jpg", 3060, 4080],
     ["konie-2", "", "20260616_203536.jpg", 3060, 4080],
@@ -204,6 +210,11 @@ export const photos: Photo[] = [
   photo("edukacja-2", "Edukacja/edukacja-zajecia.jpg", 452, 338, 2),
   photo("wywiad", "Wystawa i wydarzenia/wywiad-na-wystawie.jpg", 1080, 1080, 3),
   photo("spotkanie-syc", "Wystawa i wydarzenia/spotkanie-super-yachts-club.jpg", 543, 724, 4),
+  photo("spotkanie-syc-2", "Wystawa i wydarzenia/spotkanie-syc-2.jpg", 543, 724, 5),
+  photo("spotkanie-syc-3", "Wystawa i wydarzenia/spotkanie-syc-3.jpg", 900, 1600, 6),
+  photo("spotkanie-syc-4", "Wystawa i wydarzenia/spotkanie-syc-4.jpg", 900, 1600, 0),
+  photo("spotkanie-syc-5", "Wystawa i wydarzenia/spotkanie-syc-5.jpg", 543, 724, 1),
+  photo("wystawa-roza", "Wystawa i wydarzenia/wystawa-roza.jpg", 1017, 678, 2),
   photo("turniej-ug", "Wystawa i wydarzenia/turniej-ug-golf-club.jpg", 1600, 1200, 5),
   photo("wystawa-sand-valley", "Wystawa i wydarzenia/wystawa-sand-valley.jpg", 1200, 1600, 6),
   ...[
