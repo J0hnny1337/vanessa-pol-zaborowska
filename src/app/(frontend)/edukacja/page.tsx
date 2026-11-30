@@ -59,6 +59,26 @@ export default async function EducationPage() {
         </section>
       )}
 
+      {page.schools && (
+        <section className="schools" aria-labelledby="schools-h">
+          <div className="wide">
+            <h2 id="schools-h" className="h2" data-reveal>{page.schools.title.pl}</h2>
+            <p className="schools-lead" data-reveal>{page.schools.lead.pl}</p>
+            <ul className="topic-list" data-reveal>
+              {page.schools.items.map((s, i) => (
+                <li key={i}>
+                  <h3>{s.name}</h3>
+                  <div>
+                    <p>{s.field.pl}</p>
+                    {s.note && <p className="schools-note">{s.note.pl}</p>}
+                  </div>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
+
       {page.topics && (
         <section className="topics" aria-labelledby="topics-h">
           <div className="wide">

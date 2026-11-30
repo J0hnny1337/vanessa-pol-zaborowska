@@ -291,6 +291,9 @@ figcaption strong { color: var(--ink); font-weight: 400; }
 .lessons-list .lessons-lead { margin: 1.6rem 0 .6rem; font-weight: 400; }
 .lessons-points { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .5rem; }
 .lessons-points li { background: var(--bg); color: var(--ink); padding: .35rem .8rem; line-height: 1.4; }
+.schools { padding: 0 0 var(--section); }
+.schools-lead { margin: 1rem 0 0; max-width: 60ch; }
+.schools-note { margin-top: .6rem !important; font-weight: 300; font-size: var(--t-small); color: var(--soft); }
 .contact-big { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.4rem; }
 .contact-big span { display: block; font-size: var(--t-small); }
 .contact-big a { font-size: var(--t-lead); color: var(--ink); text-decoration-thickness: 1px; text-underline-offset: 6px; }

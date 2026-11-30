@@ -301,6 +301,18 @@ export const contentPages: Record<string, ContentPage> = {
             "Watercolour, pen and ink drawing, acrylic painting and mixed media. You learn each technique in practice, from first attempts to your own style.") },
       ],
     },
+    schools: {
+      title: t("Gdzie studiują uczniowie", "Where her students study"),
+      lead: t("Uczniowie przygotowani na zajęciach dostali się m.in. na:", "Students prepared in her classes have been admitted to, among others:"),
+      items: [
+        { name: "University of Roehampton, Londyn", field: t("Games Design", "Games Design") },
+        { name: "Uniwersytet Artystyczny im. Magdaleny Abakanowicz w Poznaniu", field: t("Malarstwo", "Painting") },
+        { name: "Akademia Sztuki w Szczecinie", field: t("Uczelnia publiczna", "Public university"),
+          note: t("Studia obejmują kształcenie w zakresie sztuk wizualnych, muzycznych i projektowych, na przykład architektura wnętrz, grafika, moda, film, komunikacja wizualna, fotografia, scenografia i wzornictwo.",
+            "Studies cover the visual arts, music and design, for example interior architecture, graphic design, fashion, film, visual communication, photography, stage design and product design.") },
+        { name: "Państwowa Akademia Nauk Stosowanych w Koszalinie (PANS)", field: t("Uczelnia publiczna", "Public university") },
+      ],
+    },
     contact: { sentence: t("Zajęcia odbywają się indywidualnie i w grupach, w pracowni i w plenerze.", "Classes for individuals and groups, in the studio and outdoors."),
       question: t("Chcesz umówić lekcje?", "Would you like to book lessons?"), subject: "Zajęcia z rysunku i malarstwa" },
     photoId: "edukacja-2",
