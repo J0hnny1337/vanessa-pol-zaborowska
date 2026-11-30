@@ -26,7 +26,7 @@ export default async function Footer({ site, nav }: { site: SiteSettings; nav: N
       )}
       <div className="footer-side">
         {site.logo ? (
-          <Image className="footer-sign" src={site.logo.src} alt={site.logo.alt.pl} width={1200} height={483} />
+          <Image className="footer-sign" src={site.logo.src} alt={site.logo.alt.pl} width={1200} height={259} />
         ) : (
           <p className="footer-name">{site.artistName}</p>
         )}

@@ -23,7 +23,9 @@ export default async function HomePage() {
   });
 
   // Gdzie zobaczyć obrazy: najnowsze pozycje z listy wystaw.
-  const where = site.exhibitions.slice(0, 5);
+  // Najpierw stałe ekspozycje, potem najnowsze wystawy (razem 5).
+  const ongoing = site.exhibitions.filter((e) => e.ongoing);
+  const where = [...ongoing, ...site.exhibitions.filter((e) => !e.ongoing).slice(0, Math.max(0, 5 - ongoing.length))];
   const wherePhoto = site.exhibitionPhotos[1];
 
   return (
@@ -44,7 +46,7 @@ export default async function HomePage() {
           <section className="letter" aria-labelledby="letter-h" data-reveal>
             <h2 id="letter-h" className="h2">Kilka słów ode mnie</h2>
             {home.letter.map((p, i) => <p key={i}>{p}</p>)}
-            {site.logo && <Image className="letter-sign" src={site.logo.src} alt={site.logo.alt.pl} width={1200} height={483} />}
+            {site.logo && <Image className="letter-sign" src={site.logo.src} alt={site.logo.alt.pl} width={1200} height={259} />}
             <p className="soft">Vanessa Pol-Zaborowska, malarka</p>
             <Link className="text-link" href="/o-autorce">Więcej o autorce</Link>
           </section>

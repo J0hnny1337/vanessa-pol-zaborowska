@@ -91,7 +91,7 @@ figcaption strong { color: var(--ink); font-weight: 400; }
 .header-in { max-width: var(--w-wide); margin: 0 auto; padding: .8rem var(--gutter); display: flex; align-items: center; justify-content: space-between; gap: 2rem; }
 .brand { display: flex; align-items: center; }
 .logo { font-size: 1.35rem; font-weight: 300; color: var(--ink); text-decoration: none; line-height: 1.2; }
-.logo img { display: block; height: 46px; width: auto; }
+.logo img { display: block; height: 58px; width: auto; }
 .nav { display: flex; align-items: center; gap: 1.8rem; }
 .nav > a, .nav-item > a { text-decoration: none; font-size: 16px; font-weight: 300; color: var(--ink); transition: opacity .15s; }
 .nav > a:hover, .nav-item > a:hover { opacity: .6; }
@@ -132,7 +132,7 @@ figcaption strong { color: var(--ink); font-weight: 400; }
 .letter { margin-top: var(--section); }
 .letter p { max-width: 60ch; font-style: italic; }
 .letter p.soft { font-style: normal; }
-.letter-sign { width: 220px; height: auto; margin: 2rem 0 .4rem; }
+.letter-sign { width: 300px; height: auto; margin: 2rem 0 .4rem; }
 .letter .soft { font-size: var(--t-small); margin-bottom: 2rem; }
 
 /* Serie obrazów: obraz i nazwa, kliknięcie prowadzi do serii w Portfolio */
@@ -351,7 +351,7 @@ figcaption strong { color: var(--ink); font-weight: 400; }
 .footer-pic { position: relative; min-height: 100%; }
 .footer-pic .art { position: absolute !important; inset: 0; aspect-ratio: auto !important; }
 .footer-side { padding: clamp(3rem, 6vw, 5rem) var(--gutter) 2rem clamp(2rem, 5vw, 5rem); display: flex; flex-direction: column; }
-.footer-sign { width: 200px; height: auto; margin-bottom: 1rem; }
+.footer-sign { width: 280px; height: auto; margin-bottom: 1rem; }
 .footer-name { font-size: var(--t-lead); color: var(--ink); }
 .footer-note { max-width: 40ch; color: var(--soft); margin-bottom: 3rem; }
 .footer-menu { list-style: none; margin: 0 0 3.5rem; padding: 0; display: grid; gap: .5rem; }
@@ -430,7 +430,7 @@ body { padding-bottom: var(--consent-h, 0px); }
 
 /* ===== Telefon ===== */
 @media (max-width: 899px) {
-  .logo img { height: 38px; }
+  .logo img { height: 46px; }
   .intro-in, .bio-in, .exh-in, .talks-in, .pt-about-in, .prize-in, .where-in { grid-template-columns: 1fr; }
   .intro-media .art, .intro-portrait .art { max-height: 60svh; }
   .side-art, .exh-photos { position: static; }

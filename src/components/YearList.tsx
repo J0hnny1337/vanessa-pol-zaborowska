@@ -1,13 +1,14 @@
-/** Wpisy pogrupowane po roku: rok raz, po lewej, a obok wszystkie wpisy z tego roku. */
-export default function YearList({ items }: { items: { year: number; title: string; place?: string; text?: string }[] }) {
-  const years = [...new Set(items.map((e) => e.year))];
+/** Wpisy pogrupowane po roku: rok raz, po lewej, a obok wszystkie wpisy z tego roku. Stałe ekspozycje mają rok „od …”. */
+export default function YearList({ items }: { items: { year: number; title: string; place?: string; text?: string; ongoing?: boolean }[] }) {
+  const label = (e: { year: number; ongoing?: boolean }) => (e.ongoing ? `od ${e.year}` : String(e.year));
+  const groups = [...new Set(items.map(label))];
   return (
     <ol className="years">
-      {years.map((y) => (
-        <li key={y}>
-          <span className="year">{y}</span>
+      {groups.map((g) => (
+        <li key={g}>
+          <span className="year">{g}</span>
           <ul>
-            {items.filter((e) => e.year === y).map((e, i) => (
+            {items.filter((e) => label(e) === g).map((e, i) => (
               <li key={i}>
                 {e.title}
                 {e.place && <span className="place">{e.place}</span>}

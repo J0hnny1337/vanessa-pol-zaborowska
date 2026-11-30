@@ -21,7 +21,7 @@ export default function Header({ site, nav }: { site: SiteSettings; nav: NavItem
         <div className="brand">
           <Link href="/" className="logo" onClick={close}>
             {site.logo ? (
-              <Image src={site.logo.src} alt={site.logo.alt.pl} width={1200} height={483} priority />
+              <Image src={site.logo.src} alt={site.logo.alt.pl} width={1200} height={259} priority />
             ) : (
               site.artistName
             )}

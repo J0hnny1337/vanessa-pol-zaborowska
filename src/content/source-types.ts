@@ -28,7 +28,7 @@ export type Painting = {
 /** Zdjęcie, które nie jest obrazem: artystka, wystawy, wydarzenia. */
 export type Photo = { id: string; ratio: string; image?: Img; placeholder: string; source?: string };
 
-export type Exhibition = { year: number; title: string; place?: string };
+export type Exhibition = { year: number; title: string; place?: string; ongoing?: boolean }; // ongoing: stała ekspozycja, rok = „od”
 
 export type SiteSettings = {
   artistName: string;

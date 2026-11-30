@@ -49,7 +49,7 @@ export const site: SiteSettings = {
   ],
   // Od najnowszych. Strona pokazuje pierwsze pozycje, resztę po kliknięciu „Pokaż wszystkie”.
   exhibitions: [
-    { year: 2025, title: "Ekspozycja stała", place: "Club Golfowy, Gdynia" },
+    { year: 2025, title: "Ekspozycja stała", place: "Club Golfowy, Gdynia", ongoing: true },
     { year: 2024, title: "Ekspozycja obrazów", place: "Galeria Sztuki Ado-Art, Gdynia, Warszawa" },
     { year: 2024, title: "Spotkanie autorskie literacko-malarskie", place: "Galeria Sztuki Rosen ART, Sopot" },
     { year: 2023, title: "30-lecie pracy twórczej, wydanie tomiku prozy poetyckiej „Druga Strona Ciszy”" },
@@ -60,6 +60,7 @@ export const site: SiteSettings = {
     { year: 2018, title: "Galeria autorska", place: "Hotel „Senator”, Dźwirzyno" },
     { year: 2017, title: "Ogólnopolska Wystawa Marynistyczna", place: "Galeria „N”, Koszalin" },
     { year: 2017, title: "Wystawa ogólnopolska „Mistrz i jego uczeń”, pod patronatem Prezydenta Miasta Koszalina", place: "Koszalin" },
+    { year: 2016, title: "Ekspozycja stała", place: "Hotel „Senator”, Dźwirzyno", ongoing: true },
     { year: 2016, title: "Ogólnopolska Wystawa Zbiorowa „Koszalin i inne zakątki Polski”, z okazji 750-lecia Koszalina", place: "Galeria „N”, Koszalin" },
     { year: 2016, title: "Wystawa ogólnopolska „Mistrz i jego uczeń”, pod patronatem Prezydenta Miasta Koszalina", place: "Koszalin" },
     { year: 2016, title: "Wystawa zbiorowa Stowarzyszenia Artystów Grupy Kołobrzeg", place: "Galeria Współczesna" },
@@ -147,6 +148,8 @@ export const paintings: Painting[] = [
   ]).concat(
     inSeries("pejzaz", "Pejzaże i miasta", [["szkocja-pejzaz", "Szkocja", "szkocjaPejzaz.jpg", 620, 620]], 7)
       .map((p) => ({ ...p, order: 2.5, technique: t("Akwarela", "Watercolour") })), // zaraz po „Grecji”, żeby był widoczny bez rozwijania
+    inSeries("pejzaz", "Pejzaże i miasta", [["dworek-chopina", "Dworek Fryderyka Chopina, Żelazowa Wola", "dworek-chopina.jpg", 1006, 748]], 8)
+      .map((p) => ({ ...p, order: 2.6 })), // zaraz po „Szkocji”
   ),
   ...inSeries("portret", "Portrety i postacie", [
     ["chopin", "Chopin", "ChopinGrudzien.jpg", 13206, 9716],

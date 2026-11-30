@@ -34,7 +34,7 @@ const para = (items: L10n[] = []) => items.map((p) => p.pl);
 const site: SiteSettings = {
   artistName: src.site.artistName,
   tagline: src.site.tagline,
-  logo: { src: "/img/podpis.png", alt: t("Vanessa Pol-Zaborowska, podpis") },
+  logo: { src: "/img/podpis-2.png", alt: t("Vanessa Pol-Zaborowska, podpis") },
   phone: src.site.phone,
   social: src.site.social,
   bio: para(src.site.bio),
