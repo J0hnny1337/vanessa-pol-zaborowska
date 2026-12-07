@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Analytics } from "@vercel/analytics/next";
 import "@fontsource-variable/jost";
 import "@fontsource-variable/jost/wght-italic.css";
 import "./globals.css";
@@ -35,6 +36,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         <Footer site={site} nav={nav} />
         <Reveal />
         <ConsentBanner />
+        <Analytics />
       </body>
     </html>
   );
