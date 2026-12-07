@@ -129,7 +129,6 @@ export const paintings: Painting[] = [
     ["port", "Port", "PORTlipiec.jpg", 800, 591],
     ["marynistyka", "Marynistyka", "marzecMarynistyka.jpg", 800, 578],
     ["mar-fb", "", "FB_IMG_1750537274076.jpg", 2048, 1314],
-    ["mar-2026", "", "20260616_143004.jpg", 3060, 4080],
   ]),
   ...inSeries("marynistyka", "Morze i plaża", [
     ["impresja", "Impresja", "impresjaStyczen.jpg", 11843, 8757],
