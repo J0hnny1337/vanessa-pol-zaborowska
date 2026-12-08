@@ -189,7 +189,10 @@ export const paintings: Painting[] = [
     ["abstrakcja-fb", "", "FB_IMG_1748365051309.jpg", 640, 1316],
     ["abstrakcja-czerwien", "", "abstrakcja-czerwien.jpg", 1200, 1600],
     ["abstrakcja-w-ramie", "", "abstrakcja-w-ramie.png", 381, 333],
-  ]),
+  ]).concat(
+    inSeries("abstrakcje", "Abstrakcje", [["abstrakcja-twarz", "", "abstrakcja-twarz.jpg", 430, 372]], 4)
+      .map((p) => ({ ...p, order: 1.5 })), // zaraz po „Euforii”
+  ),
 ];
 
 // Zdjęcia z folderu "zdjęcia-malarka/Zdjęcia malarki". Podstrony odwołują się do nich po id.
