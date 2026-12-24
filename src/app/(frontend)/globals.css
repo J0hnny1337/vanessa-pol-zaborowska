@@ -201,6 +201,12 @@ figcaption strong { color: var(--ink); font-weight: 400; }
 .prize .h2, .prize .text-link { color: #fff; }
 .prize p { max-width: 58ch; margin-bottom: 2rem; }
 .prize-in { display: grid; grid-template-columns: 1.3fr 1fr; gap: clamp(2.5rem, 6vw, 5rem); align-items: center; }
+.thanks { padding: var(--section) 0 0; }
+.thanks-in { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(2.5rem, 6vw, 5rem); align-items: center; }
+.thanks p { max-width: 52ch; }
+.thanks .soft { font-size: var(--t-small); margin-bottom: 1.6rem; }
+.thanks-photos { display: grid; grid-template-columns: 1.7fr 1fr; gap: 1.2rem; align-items: end; }
+.thanks-photos figure { margin: 0; }
 .quote { padding: var(--section) 0 3rem; }
 .quote blockquote { margin: 0; }
 .quote p { font-size: var(--t-h2); line-height: 1.3; font-weight: 200; font-style: italic; color: var(--ink); max-width: 44ch; margin: 0 auto; text-align: center; }
@@ -433,7 +439,7 @@ body { padding-bottom: var(--consent-h, 0px); }
 /* ===== Telefon ===== */
 @media (max-width: 899px) {
   .logo img { height: 46px; }
-  .intro-in, .bio-in, .exh-in, .talks-in, .pt-about-in, .prize-in, .where-in { grid-template-columns: 1fr; }
+  .intro-in, .bio-in, .exh-in, .talks-in, .pt-about-in, .prize-in, .where-in, .thanks-in { grid-template-columns: 1fr; }
   .intro-media .art, .intro-portrait .art { max-height: 60svh; }
   .side-art, .exh-photos { position: static; }
   .stage { grid-template-columns: 1fr; gap: 0; }

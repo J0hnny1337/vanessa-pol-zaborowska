@@ -163,6 +163,11 @@ export const paintings: Painting[] = [
   ]).concat(
     inSeries("portret", "Portrety i postacie", [["studium-stopy", "Studium stopy", "studium-stopy.jpg", 572, 756]], 9)
       .map((p) => ({ ...p, order: 5.5, year: 2026, technique: t("Akwarela", "Watercolour") })), // zaraz po „Akcie”
+    inSeries("portret", "Portrety i postacie", [
+      ["marilyn", "Marilyn", "marilyn-czerwona.jpg", 1200, 1600],
+      ["marilyn-2", "Marilyn II", "marilyn-szara.jpg", 1090, 1600],
+    ], 10).map((p, i) => ({ ...p, order: 5.6 + i / 10, year: 2010 })), // karykatury, zaraz po „Studium stopy”
+    inSeries("portret", "Portrety i postacie", [["pocalunek", "Pocałunek (wg Gustava Klimta)", "pocalunek-klimt.jpg", 359, 479]], 12),
   ),
   ...inSeries("martwa-natura", "Kwiaty", [
     ["lilie-wodne", "Lilie wodne", "lilieWodneMaj.jpg", 8903, 8111],
@@ -175,6 +180,8 @@ export const paintings: Painting[] = [
     ["konie-1", "", "20260616_142640.jpg", 3060, 4080],
     ["konie-2", "", "20260616_203536.jpg", 3060, 4080],
     ["konie-fb", "", "FB_IMG_1739215377929.jpg", 1080, 1440],
+    ["kea", "Kea", "ptaki-kea.jpg", 1200, 655],
+    ["slepowron", "Ślepowron", "ptaki-slepowron.jpg", 1200, 785],
   ]),
   ...inSeries("akwarele-golfowe", "Golf", [
     ["golf-1", "", "20250507_065947.jpg", 3000, 4000],
@@ -219,6 +226,9 @@ export const photos: Photo[] = [
   photo("wystawa-roza", "Wystawa i wydarzenia/wystawa-roza.jpg", 1017, 678, 2),
   photo("turniej-ug", "Wystawa i wydarzenia/turniej-ug-golf-club.jpg", 1600, 1200, 5),
   photo("wystawa-sand-valley", "Wystawa i wydarzenia/wystawa-sand-valley.jpg", 1200, 1600, 6),
+  photo("wernisaz-rosenart", "Wystawa i wydarzenia/wernisaz-rosenart.jpg", 900, 1600, 0),
+  photo("podziekowanie-ug", "Wystawa i wydarzenia/podziekowanie-ug.jpg", 1200, 1300, 1),
+  photo("podziekowanie-ug-wreczenie", "Wystawa i wydarzenia/podziekowanie-ug-wreczenie.jpg", 1800, 1350, 2),
   ...[
     ["FB_IMG_1750537266390.jpg", 1366, 2048], ["FB_IMG_1753471457652.jpg", 1440, 960], ["FB_IMG_1753471490826.jpg", 1440, 960],
     ["FB_IMG_1758523641417.jpg", 1080, 1080], ["FB_IMG_1761856127797.jpg", 2000, 1133], ["FB_IMG_1761856137990.jpg", 2000, 1834],
@@ -360,6 +370,10 @@ export const contentPages: Record<string, ContentPage> = {
       ],
     },
     items: [
+      { year: 2026, title: t("Podziękowanie od Uniwersytetu Gdańskiego i UG Golf Club", "Thanks from the University of Gdańsk and UG Golf Club"), place: "Gdańsk",
+        date: "2026-12-11", photoId: "podziekowanie-ug-wreczenie",
+        text: t("11 grudnia 2026 roku Vanessa odebrała od Uniwersytetu Gdańskiego i UG Golf Club podziękowanie za wyjątkowy wkład artystyczny w rozwój Akademickiego Klubu Golfowego. Jej twórczość nadała klubowym wyróżnieniom szczególny charakter, łącząc świat sztuki i sportu.",
+          "On 11 December 2026 the University of Gdańsk and UG Golf Club thanked Vanessa for her exceptional artistic contribution to the university's academic golf club. Her work gave the club's awards a special character, bringing together the worlds of art and sport.") },
       { year: 2025, title: t("Ekspozycja stała w Club Golfowy", "Permanent display at the Golf Club"), place: "Gdynia",
         text: t("Obrazy Vanessy możesz oglądać na stałej ekspozycji w Club Golfowy w Gdyni.", "Vanessa's paintings are on permanent display at the Golf Club in Gdynia.") },
       { year: 2024, title: t("Galeria Sztuki Ado-Art", "Ado-Art Gallery"), place: "Gdynia, Warszawa",

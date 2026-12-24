@@ -24,6 +24,9 @@ const altOf = (id: string) =>
     : id === "spotkanie-syc-3" ? "Vanessa Pol-Zaborowska gra na fortepianie podczas spotkania autorskiego w Super Yachts Club w Gdyni"
     : id === "spotkanie-syc-4" ? "Goście spotkania literacko-malarskiego w Super Yachts Club w Gdyni"
     : id === "autorka-syc" ? "Vanessa Pol-Zaborowska podpisuje tomik przy stoliku w Super Yachts Club w Gdyni"
+    : id === "wernisaz-rosenart" ? "Wernisaż w Galerii Sztuki Rosen ART w Sopocie, goście wśród obrazów, widok z góry"
+    : id === "podziekowanie-ug" ? "Podziękowanie od Uniwersytetu Gdańskiego i UG Golf Club dla Vanessy Pol-Zaborowskiej, Gdańsk, 11 grudnia 2026"
+    : id === "podziekowanie-ug-wreczenie" ? "Vanessa Pol-Zaborowska z podziękowaniem od Uniwersytetu Gdańskiego i UG Golf Club, wśród przedstawicieli uczelni i klubu"
     : id === "wystawa-roza" ? "Vanessa Pol-Zaborowska z różą rozmawia z gośćmi na wystawie swoich prac"
     : id === "spotkanie-syc-5" ? "Czytanie prozy poetyckiej na spotkaniu autorskim w Super Yachts Club w Gdyni, w tle obrazy artystki"
     : src.site.artistName;
@@ -87,8 +90,8 @@ const slugify = (s: string) =>
 
 const articles: NewsArticle[] = (src.contentPages.aktualnosci.items ?? [])
   .map((n) => ({
-    slug: slugify(n.title.pl), title: n.title.pl, date: `${n.year}-06-01`, place: n.place,
-    excerpt: n.text?.pl, content: n.text ? [n.text.pl] : [],
+    slug: slugify(n.title.pl), title: n.title.pl, date: n.date ?? `${n.year}-06-01`, place: n.place,
+    excerpt: n.text?.pl, content: n.text ? [n.text.pl] : [], cover: photo(n.photoId),
   }))
   .sort((a, b) => b.date.localeCompare(a.date));
 

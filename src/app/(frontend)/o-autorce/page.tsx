@@ -16,7 +16,9 @@ const RECENT_FROM = 2017;
 export default async function AboutPage() {
   const header = await getPageHeader("o-autorce");
   if (!header) notFound();
-  const [site, paintings, [aboutPhoto]] = await Promise.all([getSite(), getPaintings(), getPhotos(["autorka-syc"])]);
+  const [site, paintings, [aboutPhoto], [ceremony, letter]] = await Promise.all([
+    getSite(), getPaintings(), getPhotos(["autorka-syc"]), getPhotos(["podziekowanie-ug-wreczenie", "podziekowanie-ug"]),
+  ]);
   const portrait = aboutPhoto ?? site.portrait; // zdjęcie na górze strony (site.portrait zostaje zapasowym w pasku kontaktu)
   const [education, painting, inspiration, exhibitionsBio] = site.bio;
   const chopin = paintings.find((p) => p.id === "chopin");
@@ -135,6 +137,31 @@ export default async function AboutPage() {
               <h2 className="h2">Nagrody i wyróżnienia</h2>
               <p>{exhibitionsBio}</p>
               <Link className="text-link" href="/portfolio#portret">Zobacz portrety</Link>
+            </div>
+          </div>
+        </section>
+      )}
+
+      {ceremony && letter && (
+        <section className="thanks" aria-labelledby="thanks-h">
+          <div className="wide thanks-in">
+            <div data-reveal>
+              <h2 id="thanks-h" className="h2">Podziękowanie Uniwersytetu Gdańskiego</h2>
+              <p>
+                W grudniu 2026 roku Uniwersytet Gdański i UG Golf Club podziękowały artystce za wyjątkowy
+                wkład artystyczny w rozwój Akademickiego Klubu Golfowego. Jej twórczość nadała klubowym
+                wyróżnieniom szczególny charakter, łącząc świat sztuki i sportu.
+              </p>
+              <p className="soft">Gdańsk, 11 grudnia 2026. Podpisali: JM Rektor UG prof. dr hab. Piotr Stepnowski i Zarząd UG Golf Club.</p>
+              <Link className="text-link" href="/portfolio#akwarele-golfowe">Zobacz akwarele golfowe</Link>
+            </div>
+            <div className="thanks-photos">
+              <figure>
+                <Art image={ceremony.image} placeholder={ceremony.placeholder} ratio={ceremony.ratio} sizes="(min-width: 900px) 34vw, 100vw" />
+              </figure>
+              <figure>
+                <Art image={letter.image} placeholder={letter.placeholder} ratio={letter.ratio} sizes="(min-width: 900px) 20vw, 60vw" />
+              </figure>
             </div>
           </div>
         </section>

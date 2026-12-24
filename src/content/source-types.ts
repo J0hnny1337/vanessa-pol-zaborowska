@@ -86,7 +86,7 @@ export type ServicePage = {
 };
 
 /** Wpis na liście z datą: wydarzenie, spotkanie, aktualność. */
-export type DatedItem = { year: number; title: L10n; place?: string; text?: L10n };
+export type DatedItem = { year: number; title: L10n; place?: string; text?: L10n; date?: string; photoId?: string }; // date: RRRR-MM-DD, photoId: zdjęcie w artykule
 
 /** Prosta podstrona z tekstem (Edukacja, Spotkania autorskie, Aktualności, Kontakt). */
 export type ContentPage = {
